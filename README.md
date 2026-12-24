@@ -49,4 +49,4 @@ No prometemos. Mostramos.
 
 - Sitio: [www.i2zeta.io](https://www.i2zeta.io)
 - Correo: [contacto@i2zeta.io](mailto:contacto@i2zeta.io)
-- [Instagram](https://www.instagram.com/i2zeta) · [Facebook](https://www.facebook.com/I2zeta)
+- [LinkedIn](https://www.linkedin.com/company/i2zeta) · [Instagram](https://www.instagram.com/i2zeta) · [Facebook](https://www.facebook.com/I2zeta)
